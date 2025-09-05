@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @asedadus1
-- 📫 How to reach me ... @linked - https://www.linkedin.com/in/ased-adus/ or adus001@csusm.edu
+- 📫 How to reach me ... @linked - https://www.linkedin.com/in/ased-adus/ or asedadus1@gmail.com
 
 I'm a Computer Science graduate with a minor in Mathematics, passionate about building scalable software solutions. I've gained hands-on experience through my roles at Crescent Bank and Chakra TechWorks, where I worked with AWS, Terraform, RESTful APIs, and full-stack technologies.
 
